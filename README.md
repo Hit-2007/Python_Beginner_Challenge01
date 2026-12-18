@@ -26,7 +26,7 @@ Python_Beginner_Challenge/
 ├── part2_mini_project/
 │   └── student_management_system.py
 ├── screenshots/
-│   └── (add your terminal screenshots here)
+│   └── terminal screenshots
 └── README.md
 ```
 
